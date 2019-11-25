@@ -9,3 +9,5 @@ The client makes the primary solicitation to get to an asset (arrives on your la
 The edge server nearest to the client's area recovers the mentioned assets from the essential server and conveys the assets to the client in the most brief time conceivable. 
 
 Notwithstanding sending the mentioned assets (site) to the client, the edge server will reserve those assets and spare a duplicate of every asset. Along these lines, when the client returns and demands similar assets, they can be conveyed from the edge server without returning to the essential server.
+
+Choose the [Best CDN Services](https://www.belugacdn.com/#features) with Best offers and plans
